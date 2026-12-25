@@ -1,12 +1,12 @@
 ---
 id: documentation-strategy
-title: How I'd Drive This Transformation
+title: How I'd drive this transformation
 description: "My approach to taking a fragmented global documentation estate from chaos to control."
 sidebar_label: Strategic Approach
 slug: /fm-operations/documentation-strategy
 ---
 
-# How I'd Drive This Transformation
+# How I'd drive this transformation
 
 If I walked in on day one with responsibility for all REO documentation, here's the sequence I'd follow. Not because it's some textbook framework, but because skipping steps will cost me more time later.
 
@@ -75,7 +75,7 @@ The spreadsheet becomes my north star. Every decision for the next 4 months refe
 
 **What I'd do:**
 
-I'd go through each document and score it across seven dimensions (see [Documentation Audit](/docs/process-governance/audit) for the full framework):
+I'd go through each document and score it across seven dimensions (see [Documentation audit](/docs/process-governance/audit) for the full framework):
 
 - Accuracy (Is this still correct?)
 - Completeness (Are critical steps missing?)

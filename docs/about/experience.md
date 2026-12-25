@@ -4,7 +4,7 @@ title: Experience
 description: "Work history covering technical writing roles at KX and PrimaryBid, plus nine years of freelance technical content work."
 ---
 
-# Work Experience
+# Work experience
 
 ## KX – Senior Technical Writer (2024–Present)
 **February 2024 – Present · London**

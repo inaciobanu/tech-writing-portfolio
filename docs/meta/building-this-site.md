@@ -1,10 +1,10 @@
 ---
 id: building-this-site
-title: Building This Site
+title: How I build this site
 description: "The pipelines behind this portfolio: spec-driven API reference generation, a cross-repo sync from a live mock API, a Vale prose gate with house rules, and PR previews built on a storage trick."
 ---
 
-# Building This Site
+# How I build this site
 
 This is a Docusaurus site, but the parts worth explaining aren't the theme – they're the build. Six pieces keep the content honest without me touching it by hand: the API reference, the prose gate, the PR previews, the cross-repo sync, the social images, and the agent-facing export.
 
@@ -70,6 +70,6 @@ A comment on the pull request links to the rendered preview once it's live, so a
 
 That export is a plain-text reader, though, not a browser: it reads whatever's on disk and does light cleanup, but it can't evaluate React. The API overview page originally read its version and base URL from a live component, which meant the export would have shown the raw unevaluated code instead of a number.
 
-The fix was to drop that page back to a plain link to the [API Reference](/docs/api/reference/payflow-api) – which already prints its version as static text, regenerated fresh by `gen-api-docs` on every build – rather than duplicate it with something clever that only works for a browser. 
+The fix was to drop that page back to a plain link to the [API reference](/docs/api/reference/payflow-api) – which already prints its version as static text, regenerated fresh by `gen-api-docs` on every build – rather than duplicate it with something clever that only works for a browser. 
 
 One honest gap remains: the reference pages themselves are still full of the OpenAPI theme's own React components (schema tabs, the API explorer), so their raw `.md` exports are noisier than the hand-written pages. Vale already excludes that folder from prose linting for the same underlying reason; the LLMs export doesn't have an equivalent exclusion yet.

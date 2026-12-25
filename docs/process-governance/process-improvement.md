@@ -1,8 +1,8 @@
 ---
 id: process-improvement
-title: Finding and Fixing a Broken Process
+title: Finding and fixing a broken process
 description: "Why scheduled SOP reviews stopped happening in practice, and the workflow automation built to fix it."
-sidebar_label: Process Improvement
+sidebar_label: Process improvement
 slug: /process-governance/process-improvement
 ---
 

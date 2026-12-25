@@ -1,6 +1,6 @@
 ---
 id: confluence-build
-title: Building the Space in Confluence
+title: Building the space in Confluence
 description: "How I built a governed Confluence documentation space for a fictional network infrastructure team: the structure, the ownership and review model, what's automated, and what I learned."
 sidebar_label: Confluence Build
 slug: /process-governance/confluence-build

@@ -111,6 +111,6 @@ Confirm it in your Dashboard under **Payments → Test Payments**.
 
 ## What's next?
 
-- [Integration Guide](./integration) – add PayFlow to a real application
-- [API Reference](../api/reference/payflow-api) – full reference for all available endpoints
-- [Error Handling](../api/errors) – how to handle failures and retries
+- [Integration guide](./integration) – add PayFlow to a real application
+- [API reference](../api/reference/payflow-api) – full reference for all available endpoints
+- [Error handling](../api/errors) – how to handle failures and retries

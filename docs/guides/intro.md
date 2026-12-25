@@ -1,12 +1,12 @@
 ---
 id: intro
-title: Developer Guides
+title: Developer guides
 description: "An overview of the PayFlow developer guides, from your first test payment to a production-ready integration."
 sidebar_label: Overview
 slug: /guides/intro
 ---
 
-# Developer Guides
+# Developer guides
 
 These guides walk you through common integration patterns with the PayFlow API â€“ from your first test payment to a production-ready subscription setup.
 
@@ -15,8 +15,8 @@ These guides walk you through common integration patterns with the PayFlow API â
 | Guide | What you'll learn |
 |---|---|
 | [Quickstart](./quickstart) | Make your first API call in under 5 minutes |
-| [Integration Guide](./integration) | Set up PayFlow in a Node.js or Python app |
-| [Best Practices](./best-practices) | Idempotency, webhooks, and error handling patterns |
+| [Integration guide](./integration) | Set up PayFlow in a Node.js or Python app |
+| [Best practices](./best-practices) | Idempotency, webhooks, and error handling patterns |
 
 ## Before you start
 

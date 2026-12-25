@@ -6,11 +6,11 @@ import Heading from '@theme/Heading';
 import Illustration from './Illustration';
 
 const sections = [
-  {label: 'About Me', to: '/docs/about/intro'},
-  {label: 'API Documentation', to: '/docs/api/intro'},
-  {label: 'Developer Guides', to: '/docs/guides/intro'},
-  {label: 'User Manuals', to: '/docs/manuals/intro'},
-  {label: 'Process & Governance', to: '/docs/process-governance/intro'},
+  {label: 'About me', to: '/docs/about/intro'},
+  {label: 'API documentation', to: '/docs/api/intro'},
+  {label: 'Developer guides', to: '/docs/guides/intro'},
+  {label: 'User manuals', to: '/docs/manuals/intro'},
+  {label: 'Process & governance', to: '/docs/process-governance/intro'},
   {label: 'Glossary', to: '/docs/glossary'},
 ];
 
@@ -24,7 +24,7 @@ export default function NotFoundContent({className}) {
             <Translate
               id="theme.NotFound.title"
               description="The title of the 404 page">
-              Page Not Found
+              Page not found
             </Translate>
           </Heading>
           <p>

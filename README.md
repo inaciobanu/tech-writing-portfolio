@@ -1,4 +1,4 @@
-# 📝 Ina's Technical Writing Portfolio
+# 📝 Ina's technical writing portfolio
 
 A Docusaurus-powered technical writing portfolio showcasing API documentation, developer guides, user manuals, documentation systems work, and facilities management operations – built docs-as-code, with CI enforcing prose style and link integrity.
 
@@ -8,19 +8,19 @@ A Docusaurus-powered technical writing portfolio showcasing API documentation, d
 
 ---
 
-## Portfolio Contents
+## Portfolio contents
 
 | Section | Description |
 |---|---|
-| 🔌 **API Documentation** | REST API reference for a payments API – authentication, endpoints, error codes, and rate limiting. The endpoint reference is generated from an OpenAPI spec, not hand-written. |
-| 🛠️ **Developer Guides** | Quickstart, integration walkthrough, production best practices, and a Code in Docs style guide |
-| 📖 **User Manuals** | End-user documentation covering onboarding, dashboard features, and troubleshooting |
-| 🗂️ **Process & Governance** | Case study on auditing and redesigning a documentation space – information architecture, ownership, review workflows, a sample SOP, and workflow automation |
-| 🏢 **FM Operations** | Case study on auditing and transforming fragmented global facilities management documentation across three regions – master inventory, risk-based prioritisation, and a sample PPM procedure |
+| 🔌 **API documentation** | REST API reference for a payments API – authentication, endpoints, error codes, and rate limiting. The endpoint reference is generated from an OpenAPI spec, not hand-written. |
+| 🛠️ **Developer guides** | Quickstart, integration walkthrough, production best practices, and a Code in Docs style guide |
+| 📖 **User manuals** | End-user documentation covering onboarding, dashboard features, and troubleshooting |
+| 🗂️ **Process & governance** | Case study on auditing and redesigning a documentation space – information architecture, ownership, review workflows, a sample SOP, and workflow automation |
+| 🏢 **FM operations** | Case study on auditing and transforming fragmented global facilities management documentation across three regions – master inventory, risk-based prioritisation, and a sample PPM procedure |
 
 ---
 
-## Documentation Engineering
+## Documentation engineering
 
 This isn't just written content – the repo enforces it:
 
@@ -34,7 +34,7 @@ This isn't just written content – the repo enforces it:
 
 ---
 
-## About This Portfolio
+## About this portfolio
 
 I'm a London-based technical writer with experience documenting APIs, developer tools, and SaaS products. I work docs-as-code – writing in Markdown, collaborating in Git, and shipping documentation alongside the product.
 
@@ -46,7 +46,7 @@ I'm a London-based technical writer with experience documenting APIs, developer 
 
 ---
 
-## Run Locally
+## Run locally
 
 **Requirements:** Node.js 18+
 
@@ -105,7 +105,7 @@ The site is published by GitHub Actions – GitHub Pages must be set to deploy f
 
 ---
 
-## Project Structure
+## Project structure
 
 ```
 tech-writing-portfolio/
@@ -151,7 +151,7 @@ tech-writing-portfolio/
 
 ---
 
-## Adding a New Section
+## Adding a new section
 
 1. Create a folder under `docs/` (e.g. `docs/tutorials/`)
 2. Add `.md` files with front matter (`id`, `title`)
@@ -160,7 +160,7 @@ tech-writing-portfolio/
 
 ---
 
-## Built With
+## Built with
 
 - [Docusaurus 3](https://docusaurus.io/) – documentation framework by Meta
 - [`docusaurus-plugin-openapi-docs`](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) – generates API reference pages from an OpenAPI spec

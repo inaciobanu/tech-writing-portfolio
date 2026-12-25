@@ -88,4 +88,4 @@ For example:
 }
 ```
 
-See [Error Codes](./errors) for the fix for each code.
+See [Error codes](./errors) for the fix for each code.

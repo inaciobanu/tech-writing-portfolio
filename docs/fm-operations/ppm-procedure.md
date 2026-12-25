@@ -1,15 +1,15 @@
 ---
 id: ppm-procedure
-title: Planned Preventive Maintenance Procedure
+title: Planned preventive maintenance procedure
 description: "Fictional sample SOP demonstrating documentation governance, operational writing, and audit-ready procedure design for facilities management."
-sidebar_label: PPM Procedure Sample
+sidebar_label: PPM procedure sample
 slug: /fm-operations/ppm-procedure
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# SOP: Planned Preventive Maintenance
+# SOP: Planned preventive maintenance
 
 **Sample procedure demonstrating documentation governance and operational writing for facilities management environments.**
 
@@ -106,7 +106,7 @@ Before maintenance can begin, the following **must** be confirmed:
 
 ---
 
-## Step-by-Step Procedure
+## Step-by-step procedure
 
 ### 1. Review the maintenance schedule
 
@@ -164,7 +164,7 @@ Before maintenance can begin, the following **must** be confirmed:
 - Work safely and follow all safety procedures documented for that asset type
 - Note any observations or concerns in the work order
 
-**Decision point – Defect found:** If you find a defect during maintenance, see the [Escalation Matrix](#escalation-matrix) below.
+**Decision point – Defect found:** If you find a defect during maintenance, see the [Escalation matrix](#escalation-matrix) below.
 
 **Decision point – Parts shortage:** If a required part is unavailable, escalate to Maintenance Coordinator before delaying the work.
 

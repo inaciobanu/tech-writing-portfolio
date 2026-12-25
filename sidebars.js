@@ -22,7 +22,7 @@ const sidebars = {
   aboutSidebar: [
     {
       type: 'category',
-      label: 'About Me',
+      label: 'About me',
       items: [
         'about/intro',
         'about/experience',
@@ -34,13 +34,13 @@ const sidebars = {
   apiSidebar: [
     {
       type: 'category',
-      label: 'API Documentation',
+      label: 'API documentation',
       items: [
         'api/intro',
         'api/authentication',
         {
           type: 'category',
-          label: 'API Reference',
+          label: 'API reference',
           link: { type: 'doc', id: 'api/reference/payflow-api' },
           items: apiReferenceItems,
         },
@@ -55,7 +55,7 @@ const sidebars = {
   guidesSidebar: [
     {
       type: 'category',
-      label: 'Developer Guides',
+      label: 'Developer guides',
       items: [
         'guides/intro',
         'guides/quickstart',
@@ -68,7 +68,7 @@ const sidebars = {
   manualsSidebar: [
     {
       type: 'category',
-      label: 'User Manuals',
+      label: 'User manuals',
       items: [
         'manuals/intro',
         'manuals/getting-started',
@@ -80,7 +80,7 @@ const sidebars = {
   processGovernanceSidebar: [
     {
       type: 'category',
-      label: 'Process & Governance',
+      label: 'Process & governance',
       items: [
         'process-governance/intro',
         'process-governance/audit',
@@ -96,7 +96,7 @@ const sidebars = {
   fmOperationsSidebar: [
     {
       type: 'category',
-      label: 'FM Operations Sample',
+      label: 'FM operations sample',
       items: [
         'fm-operations/fm-intro',
         'fm-operations/documentation-strategy',

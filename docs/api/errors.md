@@ -1,10 +1,10 @@
 ---
 id: errors
-title: Error Codes
+title: Error codes
 description: "Understand and fix PayFlow API errors: response format, status codes, and what to do about each one."
 ---
 
-# Error Codes
+# Error codes
 
 The PayFlow API uses standard HTTP status codes. When an error occurs, the response body includes `error` and `message` fields.
 
@@ -37,7 +37,7 @@ The PayFlow API uses standard HTTP status codes. When an error occurs, the respo
 
 ## Common error codes
 
-Each table below covers one HTTP status. For the full Cause/Fix/Retry guidance behind each code, see the linked [API Reference](./reference/payflow-api) page.
+Each table below covers one HTTP status. For the full Cause/Fix/Retry guidance behind each code, see the linked [API reference](./reference/payflow-api) page.
 
 ### 401 – Authentication errors
 
@@ -93,7 +93,7 @@ See [Create a payment](./reference/create-payment)'s 409 response.
 | `rate_limited` | Too many requests were sent within the current window. | Slow down and honor the `Retry-After` header. |
 | `server_error` | An unexpected failure occurred on PayFlow's side. | Retry, and contact support if it persists. |
 
-Returned by every endpoint. See [Rate Limits](./rate-limits) for `rate_limited`; `server_error` isn't caused by anything in the request. Retrying won't fail again for that reason, but on a write (`createPayment`, `createRefund`, `createCustomer`) a retry without an `Idempotency-Key` risks a duplicate if the original request actually succeeded server-side despite returning `500` – always send one on writes so a retry replays the original response instead.
+Returned by every endpoint. See [Rate limits](./rate-limits) for `rate_limited`; `server_error` isn't caused by anything in the request. Retrying won't fail again for that reason, but on a write (`createPayment`, `createRefund`, `createCustomer`) a retry without an `Idempotency-Key` risks a duplicate if the original request actually succeeded server-side despite returning `500` – always send one on writes so a retry replays the original response instead.
 
 ## Handling errors
 

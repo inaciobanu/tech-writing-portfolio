@@ -1,8 +1,8 @@
 ---
 id: governance
-title: Ownership & Review Model
+title: Ownership & review model
 description: "The ownership, review-cycle, and escalation model that keeps a documentation space from decaying again."
-sidebar_label: Ownership & Review Model
+sidebar_label: Ownership & review model
 slug: /process-governance/governance
 ---
 
@@ -56,7 +56,7 @@ Pages follow `[Type] – [System] – [Topic]`, for example `SOP – Firewall �
 
 I first tried putting the status in the title (`SOP - Adding a New Site - Active`), so a retired page would be obvious in search. [Building a demo space in Confluence](./confluence-build) showed me the problem: the title and the status field on the page can disagree, and every status change means a rename that somebody has to remember. So live pages now carry their status in a field at the top of the page, and only retired pages get a marker in the title (`Archived – SOP – Sites – Add a new site`), which keeps the obvious-in-search benefit without the drift. When something's superseded it gets that marker and a banner saying why it was retired and what replaces it, then moves to the Archive rather than being deleted, which keeps the audit trail intact without cluttering search.
 
-Three templates cover most of the space: the SOP template shown in [Sample SOP Template](./template-sop), an architecture doc template (system overview, current topology, design rationale, dependencies, change history), and a meeting notes template (attendees, decisions, action items with named owners, linked back to the project they relate to). The [Confluence build](./confluence-build) adds three more: a change request, a post-incident review and a project closure. Same template, same page type, every time – a reader who's learned to navigate one SOP can navigate all of them without relearning the layout.
+Three templates cover most of the space: the SOP template shown in [Sample SOP template](./template-sop), an architecture doc template (system overview, current topology, design rationale, dependencies, change history), and a meeting notes template (attendees, decisions, action items with named owners, linked back to the project they relate to). The [Confluence build](./confluence-build) adds three more: a change request, a post-incident review and a project closure. Same template, same page type, every time – a reader who's learned to navigate one SOP can navigate all of them without relearning the layout.
 
 There's a style standard behind all of it, built on Google's developer documentation style guide: plain language over jargon, active voice, present tense, second person for anything the reader has to do, numbered steps for anything sequential, and British English spelling throughout – the space serves engineers across regions, and a single spelling convention is one less thing for anyone to second-guess. Warnings go in a labelled Caution or Important line, not buried in a paragraph. Any term that isn't obvious gets one entry in the Onboarding & Training glossary instead of being re-explained inline on every page that uses it.
 

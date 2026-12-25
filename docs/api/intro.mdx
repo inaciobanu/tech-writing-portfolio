@@ -1,14 +1,20 @@
 ---
 id: intro
-title: PayFlow API Overview
+title: PayFlow API overview
 description: "Overview of the PayFlow REST API: what it does, how it behaves, and a first request."
 sidebar_label: Overview
 slug: /api/intro
 ---
 
-# PayFlow API Overview
+:::info Portfolio sample
+PayFlow is a **sample API**, not a live payments service, and this section is a portfolio writing sample. The base URL and IDs in the examples are illustrative. A small mock service in the [`payflow-api`](https://github.com/inaciobanu/payflow-api) repository implements the API, and its automated tests check each response against the same OpenAPI spec that generates the [API reference](./reference/payflow-api).
 
-This section documents the PayFlow REST API. Use it to process payments, issue refunds, manage customers, and retrieve transaction history. For the current version and base URL, see the [API Reference](./reference/payflow-api).
+[Download the OpenAPI spec](https://raw.githubusercontent.com/inaciobanu/tech-writing-portfolio/main/openapi/payflow.yaml) (YAML), or import it into Postman or another API client to browse every request.
+:::
+
+# PayFlow API overview
+
+This section documents the PayFlow REST API. Use it to process payments, issue refunds, manage customers, and retrieve transaction history. For the current version and base URL, see the [API reference](./reference/payflow-api).
 
 :::tip Who is this for?
 This reference is written for back-end developers integrating PayFlow into a web or mobile application. You should be comfortable with REST APIs and HTTP request/response patterns.
@@ -68,6 +74,17 @@ curl https://api.payflow.io/v2/payments \
 
 A `status` of `succeeded` means the payment went through. Keep the `id` to look up or refund the payment later.
 
+**Error response** (`401 Unauthorized`, wrong API key):
+
+```json
+{
+  "error": "invalid_api_key",
+  "message": "The API key provided is not valid."
+}
+```
+
+A failed request returns an `error` code and a `message` instead of a payment. See [Error codes](./errors) for every code and its fix.
+
 ## Retry a request safely
 
 If a request times out, you don't know whether the payment was created. Send the same `Idempotency-Key` again and PayFlow returns the original response instead of creating a second charge. Reusing a key with a different body is an error:
@@ -85,12 +102,12 @@ sequenceDiagram
     PF-->>App: 409 idempotency_conflict
 ```
 
-Generate a new key for each new payment, and store it with your order so a retry reuses it. For more, see [Best Practices](../guides/best-practices#use-idempotency-keys).
+Generate a new key for each new payment, and store it with your order so a retry reuses it. For more, see [Best practices](../guides/best-practices#use-idempotency-keys).
 
 ## Next steps
 
 - [Quickstart](../guides/quickstart) – make your first call step by step
 - [Authentication](./authentication) – get your API keys and set up auth
-- [API Reference](./reference/payflow-api) – every endpoint, with request and response examples
-- [Error Codes](./errors) – understand and handle API errors
-- [Rate Limits](./rate-limits) – avoid hitting request limits
+- [API reference](./reference/payflow-api) – every endpoint, with request and response examples
+- [Error codes](./errors) – understand and handle API errors
+- [Rate limits](./rate-limits) – avoid hitting request limits

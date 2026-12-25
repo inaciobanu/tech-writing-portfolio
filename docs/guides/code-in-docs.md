@@ -1,12 +1,12 @@
 ---
 id: code-in-docs
-title: Code in Docs Style Guide
+title: Code in docs style guide
 description: "A practical style guide for presenting code, commands, inputs, outputs, and errors in technical documentation."
-sidebar_label: Code in Docs Style Guide
+sidebar_label: Code in docs style guide
 slug: /guides/code-in-docs
 ---
 
-# Code in Docs Style Guide
+# Code in docs style guide
 
 Code examples are part of the product experience. A reader should be able to tell what to copy, what to replace, what the code does, and what success looks like without reverse-engineering the page.
 
@@ -86,17 +86,29 @@ When the same task has multiple implementations, use tabs. Keep the conceptual s
 <TabItem value="python" label="Python">
 
 ```python
+import os
+from payflow import PayFlow
+
+client = PayFlow(os.environ["PAYFLOW_SECRET_KEY"])
+
 response = client.payments.create(amount=2500, currency="gbp")
+print(response.id, response.status)
 ```
 
 </TabItem>
 <TabItem value="node" label="Node.js">
 
 ```javascript
+const PayFlow = require('payflow-node');
+
+const client = new PayFlow(process.env.PAYFLOW_SECRET_KEY);
+
 const response = await client.payments.create({
   amount: 2500,
   currency: 'gbp',
 });
+
+console.log(response.id, response.status);
 ```
 
 </TabItem>
@@ -112,17 +124,29 @@ import TabItem from '@theme/TabItem';
 <TabItem value="python-live" label="Python">
 
 ```python
+import os
+from payflow import PayFlow
+
+client = PayFlow(os.environ["PAYFLOW_SECRET_KEY"])
+
 response = client.payments.create(amount=2500, currency="gbp")
+print(response.id, response.status)
 ```
 
 </TabItem>
 <TabItem value="node-live" label="Node.js">
 
 ```javascript
+const PayFlow = require('payflow-node');
+
+const client = new PayFlow(process.env.PAYFLOW_SECRET_KEY);
+
 const response = await client.payments.create({
   amount: 2500,
   currency: 'gbp',
 });
+
+console.log(response.id, response.status);
 ```
 
 </TabItem>
@@ -136,7 +160,7 @@ Use inline code for exact names that a reader may need to recognise or type:
 
 - commands: `npm run build`
 - file names: `docusaurus.config.js`
-- paths: `/v1/payments`
+- paths: `/v2/payments`
 - parameters: `customer_id`
 - environment variables: `PAYFLOW_SECRET_KEY`
 - values: `sk_test_...`
@@ -158,7 +182,7 @@ Prefer:
 > Store the idempotency key with the order before retrying the request. Reusing the same key makes a retry safe if the network fails after the server receives the request.
 >
 > ```javascript
-> const payment = await payflow.payments.create(payload, {
+> const payment = await client.payments.create(payload, {
 >   idempotencyKey: order.idempotencyKey,
 > });
 > ```
@@ -167,7 +191,7 @@ Avoid turning the sample into a transcript of the prose:
 
 ```javascript
 // Create a payment
-const payment = await payflow.payments.create(payload);
+const payment = await client.payments.create(payload);
 
 // Log the payment ID
 console.log(payment.id);
@@ -251,6 +275,19 @@ A command without an expected result leaves the reader guessing. Show a small, r
 
 Do not claim that a sample response is exhaustive if it is abbreviated. Say when fields have been omitted.
 
+### Show the failure path
+
+When a task has a common failure, show the error response and the fix beside the success case. A request with a wrong key returns this response:
+
+```json
+{
+  "error": "invalid_api_key",
+  "message": "The API key provided is not valid."
+}
+```
+
+> A `401 Unauthorized` response with `invalid_api_key` means the key is wrong or missing. Check that `PAYFLOW_SECRET_KEY` holds a valid test key, then retry the request.
+
 ## Interactive transcripts and copy behaviour
 
 Interactive sessions are useful for showing a prompt, a response, or a stateful sequence. They are poor formats for copy-and-run instructions because prompts and output are mixed together.
@@ -273,7 +310,7 @@ print(sum(items))
 If a site must support copying from transcripts, mark the block explicitly and strip prompts only from copied text. Never mutate the visible sample. A progressive-enhancement implementation can look like this:
 
 ```javascript
-document.addEventListener('click', (event) => {
+document.addEventListener('click', async (event) => {
   const button = event.target.closest('[data-copy-code]');
   if (!button) return;
 
@@ -283,11 +320,18 @@ document.addEventListener('click', (event) => {
     ? text.replace(/^\s*(>>> |\.\.\. |\$ |> )/gm, '')
     : text;
 
-  navigator.clipboard.writeText(cleanText.trimEnd());
+  try {
+    await navigator.clipboard.writeText(cleanText.trimEnd());
+    button.textContent = 'Copied';
+  } catch {
+    button.textContent = 'Copy failed';
+  }
+
+  setTimeout(() => { button.textContent = 'Copy'; }, 2000);
 });
 ```
 
-The control must provide visible feedback, work with keyboard focus, and have a non-JavaScript fallback. Do not silently strip characters from arbitrary code blocks: only opt in blocks whose metadata says that prompts are present.
+The sample gives visible feedback by changing the button label to **Copied** or **Copy failed**. Build the control as a native `<button type="button">` so it works with keyboard focus, add it with script so that readers without JavaScript see only the code block, which they can still select and copy. Do not silently strip characters from arbitrary code blocks: only opt in blocks whose metadata says that prompts are present.
 
 ## Long samples: Structure before collapse
 
@@ -441,6 +485,8 @@ Code examples are copied into real systems. Review them with the same care as pr
 - Mark destructive commands before the code, and show a safe test or cleanup path.
 - Explain required permissions and scopes where they affect the result.
 - Prefer secure defaults even when a shorter insecure example is easier to write.
+- Read secrets from environment variables instead of hard-coding them, and show the variable being set.
+- Leave TLS certificate checks on. Never show flags such as `curl -k` or `verify=False`, even for a test endpoint.
 - Route suspected secret exposure to a private security channel, not a public issue.
 
 ### Version rules
@@ -638,6 +684,8 @@ Add a regression test, ownership rule, template change, or review trigger when t
 
 Before publishing a code sample, check:
 
+### Content and format
+
 - [ ] The block has the correct language or format identifier.
 - [ ] The visible label matches the language readers are using.
 - [ ] The sample is the smallest complete path to the task.
@@ -650,16 +698,24 @@ Before publishing a code sample, check:
 - [ ] Any prompt-stripping behaviour is explicitly opted in.
 - [ ] Long code is split or disclosed with a useful summary.
 - [ ] Tabs contain equivalent, maintained examples.
+- [ ] Keyboard and narrow-screen behaviour has been checked.
+
+### Verification
+
 - [ ] The example has been tested in a clean environment.
 - [ ] The published status is **Verified** or **Manually verified**.
 - [ ] The verification date and environment are recorded.
-- [ ] Keyboard and narrow-screen behaviour has been checked.
-- [ ] The owner and technical reviewer are known.
-- [ ] The source of truth is identified.
-- [ ] The supported language, runtime, and API version are recorded.
-- [ ] Review triggers and the next review date are defined.
 - [ ] Automated checks cover what can be tested reliably.
 - [ ] Any manual-test limitation is labelled and recorded.
+
+### Ownership and maintenance
+
+- [ ] The owner, technical reviewer, and source of truth are known.
+- [ ] The supported language, runtime, and API version are recorded.
+- [ ] Review triggers and the next review date are defined.
+
+### Reader feedback
+
 - [ ] Readers have a clear way to report a broken or misleading sample.
 - [ ] The feedback route explains what information is safe to share.
 - [ ] Reports have an owner, priority, status, and resolution record.
@@ -667,12 +723,13 @@ Before publishing a code sample, check:
 
 ## References and further reading
 
-This guide is an original house style informed by established documentation and language guidance:
+This guide is an original house style informed by established documentation guidance:
 
 - [Google developer documentation style: Code in text](https://developers.google.com/style/code-in-text)
 - [Google developer documentation style: Code syntax](https://developers.google.com/style/code-syntax)
 - [Microsoft Writing Style Guide: Code examples](https://learn.microsoft.com/en-us/style-guide/developer-content/code-examples)
+
+For idiomatic samples, follow the conventions of each language:
+
 - [Python Enhancement Proposal 8](https://peps.python.org/pep-0008/)
-- [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - [Effective Go](https://go.dev/doc/effective_go)
-- [The Python Tutorial](https://docs.python.org/3/tutorial/)

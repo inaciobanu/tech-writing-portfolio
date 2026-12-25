@@ -1,10 +1,10 @@
 ---
 id: rate-limits
-title: Rate Limits
+title: Rate limits
 description: "PayFlow API rate limits by plan, and how to handle rate-limit errors."
 ---
 
-# Rate Limits
+# Rate limits
 
 PayFlow enforces rate limits to ensure API stability for all users.
 

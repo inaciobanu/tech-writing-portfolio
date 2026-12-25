@@ -141,8 +141,8 @@ const code = body.error; // for example, "card_declined"
 const message = body.message;
 ```
 
-For the full list of codes, see [Error Codes](./errors).
+For the full list of codes, see [Error codes](./errors).
 
 ### 5. Adopt idempotency keys (recommended)
 
-Version 2.4 added the `Idempotency-Key` header. Send a unique key on every write so that a retry after a network failure can't create a duplicate charge. For guidance, see [Best Practices](../guides/best-practices#use-idempotency-keys).
+Version 2.4 added the `Idempotency-Key` header. Send a unique key on every write so that a retry after a network failure can't create a duplicate charge. For guidance, see [Best practices](../guides/best-practices#use-idempotency-keys).

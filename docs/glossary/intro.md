@@ -39,7 +39,7 @@ Documentation that has defined ownership, version control, approval, and review 
 A step in a procedure where the reader must choose which path to follow based on conditions. Procedures with decision points guide users when the "right" action depends on context.
 
 **DMAIC**
-Define, Measure, Analyze, Improve, Control: a Six Sigma framework for diagnosing and fixing a broken process. Used in the [Process & Governance case study](/docs/process-governance/intro) to structure the documentation audit and redesign.
+Define, Measure, Analyze, Improve, Control: a Six Sigma framework for diagnosing and fixing a broken process. Used in the [Process & governance case study](/docs/process-governance/intro) to structure the documentation audit and redesign.
 
 **Document control**
 The metadata and processes that keep a document current and traceable. Includes owner, approver, version, effective date, review date, and change history.
@@ -148,10 +148,10 @@ The coordination of buildings, services, and workplace operations. The overarchi
 A third-party data centre where an organisation rents space, power, and connectivity for its own servers and network equipment, rather than running its own building.
 
 **DR** (Disaster recovery)
-The standby systems and procedures that let operations fail over to a secondary site if the primary one goes down. Used in the [Process & Governance case study](/docs/process-governance/structure) to describe the standby colocation facility mirroring the primary trading site.
+The standby systems and procedures that let operations fail over to a secondary site if the primary one goes down. Used in the [Process & governance case study](/docs/process-governance/structure) to describe the standby colocation facility mirroring the primary trading site.
 
 **WAN** (Wide area network)
-The connectivity that links sites together across locations, as opposed to a local network within one site. Referenced throughout the [Sample SOP Template](/docs/process-governance/template-sop) for site provisioning.
+The connectivity that links sites together across locations, as opposed to a local network within one site. Referenced throughout the [Sample SOP template](/docs/process-governance/template-sop) for site provisioning.
 
 ---
 

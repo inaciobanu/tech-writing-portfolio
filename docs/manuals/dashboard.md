@@ -1,10 +1,10 @@
 ---
 id: dashboard
-title: Dashboard Overview
+title: Dashboard overview
 description: "A tour of the PayFlow Dashboard's Payments, Customers, and Settings sections."
 ---
 
-# Dashboard Overview
+# Dashboard overview
 
 Here's what you'll find in each section of the PayFlow Dashboard.
 

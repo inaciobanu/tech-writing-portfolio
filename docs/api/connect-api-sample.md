@@ -2,7 +2,7 @@
 id: connect-api-sample
 title: "Sample: PrimaryBid Connect API"
 description: "A portfolio writing sample documenting the PrimaryBid Connect API developer portal for distribution partner integrations."
-sidebar_label: "Connect API Developer Portal (Sample)"
+sidebar_label: "Connect API Developer Portal (sample)"
 ---
 
 :::info Portfolio sample
@@ -26,7 +26,7 @@ This portal is for **software engineers** at partner organisations building inte
 - JSON request/response handling
 - Webhook event processing
 
-If you're a retail investor or internal PrimaryBid user, see the [User Guide](../manuals/intro) instead.
+If you're a retail investor or internal PrimaryBid user, see the [User guide](../manuals/intro) instead.
 
 ---
 

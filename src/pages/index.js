@@ -40,6 +40,7 @@ const personSchema = {
     'Documentation engineering',
     'Information architecture',
     'Technical writing',
+    'Information developer',
     'Documentation governance',
     'Process analysis',
     'Content lifecycle management',
@@ -100,54 +101,54 @@ const impactItems = [
 const portfolioSections = [
   {
     emoji: '🔌',
-    title: 'API & Developer Documentation',
+    title: 'API & developer documentation',
     desc: 'API references, developer portals, and integration guidance for engineers who need to ship.',
     href: '/docs/api/intro',
-    tags: ['REST API', 'OpenAPI', 'Developer Portal'],
+    tags: ['REST API', 'OpenAPI', 'Developer portal'],
   },
   {
     emoji: '🤖',
-    title: 'Data & AI Platform Docs',
+    title: 'Data & AI platform docs',
     desc: 'Documentation for real-time vector search and AI/data platforms.',
     href: '/docs/api/rotko-sample',
-    tags: ['Vector Search', 'AI/ML', 'Python Client'],
+    tags: ['Vector search', 'AI/ML', 'Python client'],
   },
   {
     emoji: '🛠️',
-    title: 'Developer Guides & Tutorials',
+    title: 'Developer guides & tutorials',
     desc: 'Quickstarts, integrations, and production guidance that reduce onboarding friction.',
     href: '/docs/guides/intro',
-    tags: ['Quickstart', 'Integration', 'Best Practices'],
+    tags: ['Quickstart', 'Integration', 'Best practices'],
   },
   {
     emoji: '💻',
-    title: 'Code in Docs Style Guide',
+    title: 'Code in docs style guide',
     desc: 'A practical standard for clear, copyable, and maintainable code examples.',
     href: '/docs/guides/code-in-docs',
-    tags: ['Code Samples', 'Docs-as-Code', 'Style Guide'],
+    tags: ['Code samples', 'Docs-as-code', 'Style guide'],
     isNew: true,
   },
   {
     emoji: '📖',
-    title: 'UX & Product Content',
+    title: 'UX & product content',
     desc: 'User guides and in-product content for complex products.',
     href: '/docs/manuals/intro',
-    tags: ['UX Writing', 'Onboarding', 'User Guides'],
+    tags: ['UX writing', 'Onboarding', 'User guides'],
   },
   {
     emoji: '🗂️',
-    title: 'Process & Governance',
+    title: 'Process & governance',
     desc: 'Audits, information architecture, ownership, and review workflows for healthy docs.',
     href: '/docs/process-governance/intro',
-    tags: ['Confluence', 'Documentation Ops', 'Process Analysis'],
+    tags: ['Confluence', 'Documentation ops', 'Process analysis'],
     isNew: true,
   },
   {
     emoji: '🏢',
-    title: 'Facilities Management Case Study',
+    title: 'Facilities management case study',
     desc: 'Auditing and transforming fragmented global facilities documentation across three regions.',
     href: '/docs/fm-operations',
-    tags: ['Facilities Management', 'Global Rollout', 'SOP Design'],
+    tags: ['Facilities management', 'Global rollout', 'SOP design'],
     isNew: true,
   },
 ];
@@ -220,13 +221,13 @@ function HomepageHero() {
           </p>
           <div className={styles.buttons}>
             <Link className="button button--secondary button--lg" to="/docs/about/intro">
-              About Me →
+              About me →
             </Link>
             <Link
               className={clsx('button button--outline button--lg', styles.heroButtonOutline)}
               to="mailto:inatechwriter@gmail.com"
             >
-              Get in Touch
+              Get in touch
             </Link>
           </div>
         </div>
@@ -308,7 +309,7 @@ export default function Home() {
           </div>
 
           {/* How I think */}
-          <h2 className={styles.sectionHeading}>How I Think About Documentation</h2>
+          <h2 className={styles.sectionHeading}>How I think about documentation</h2>
           <p className={styles.sectionSubheading}>
             Real problems I've solved – context, approach, and outcome.
           </p>
@@ -320,7 +321,7 @@ export default function Home() {
                   <div className={styles.thinkingText}>{item.problem}</div>
                 </div>
                 <div>
-                  <div className={styles.thinkingLabel}>What I Did</div>
+                  <div className={styles.thinkingLabel}>What I did</div>
                   <div className={styles.thinkingText}>{item.action}</div>
                 </div>
                 <div>
@@ -334,7 +335,7 @@ export default function Home() {
           {/* How I improve docs */}
           <div className={clsx(styles.twoColGrid, styles.section)}>
             <div>
-              <h2 className={styles.sectionHeading}>How I Improve Documentation</h2>
+              <h2 className={styles.sectionHeading}>How I improve documentation</h2>
               <p className={clsx(styles.sectionSubheading, styles.sectionSubheadingTight)}>
                 The principles I apply to every project.
               </p>
@@ -350,7 +351,7 @@ export default function Home() {
 
             {/* Technical environment */}
             <div>
-              <h2 className={styles.sectionHeading}>Technical Environment</h2>
+              <h2 className={styles.sectionHeading}>Technical environment</h2>
               <p className={clsx(styles.sectionSubheading, styles.sectionSubheadingTight)}>
                 Tools and platforms I work with daily.
               </p>
@@ -366,7 +367,7 @@ export default function Home() {
           </div>
 
           {/* Testimonials */}
-          <h2 className={styles.sectionHeadingSolo}>What People Say</h2>
+          <h2 className={styles.sectionHeadingSolo}>What people say</h2>
           <div className={styles.testimonialGrid}>
             {testimonialItems.map((t) => (
               <div key={t.name} className={styles.testimonialCard}>

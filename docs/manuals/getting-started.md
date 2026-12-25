@@ -1,10 +1,10 @@
 ---
 id: getting-started
-title: Getting Started
+title: Getting started
 description: "How to create a PayFlow account and process your first payment."
 ---
 
-# Getting Started
+# Getting started
 
 This guide walks you through creating your PayFlow account and processing your first payment.
 

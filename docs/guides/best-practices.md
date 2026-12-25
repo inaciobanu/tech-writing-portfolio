@@ -1,10 +1,10 @@
 ---
 id: best-practices
-title: Best Practices
+title: Best practices
 description: "Production best practices for a reliable PayFlow integration, including idempotency keys and webhook handling."
 ---
 
-# Best Practices
+# Best practices
 
 Follow these patterns to build a reliable, production-ready PayFlow integration.
 

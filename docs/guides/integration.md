@@ -1,10 +1,10 @@
 ---
 id: integration
-title: Integration Guide
+title: Integration guide
 description: "A step-by-step guide to integrating the PayFlow API into a Node.js Express application."
 ---
 
-# Integration Guide
+# Integration guide
 
 This guide walks through integrating PayFlow into a Node.js Express application. The same patterns apply to other languages and frameworks.
 

@@ -1,12 +1,12 @@
 ---
 id: fm-intro
-title: Facilities Management Case Study
+title: Facilities management case study
 description: "A fictional but realistic case study showing how I would take responsibility for fragmented global documentation and systematically transform it."
 sidebar_label: FM Case Study
 slug: /fm-operations
 ---
 
-# Facilities Management Documentation Transformation
+# Facilities management documentation transformation
 
 ## The scenario
 
@@ -27,5 +27,5 @@ This case study shows how I would actually approach this problem – what I'd do
 
 **Note:** This is a fictional scenario created to demonstrate real-world documentation governance and operational writing.
 
-For the underlying page structure, see the [Sample SOP Template](/docs/process-governance/template-sop).
+For the underlying page structure, see the [Sample SOP template](/docs/process-governance/template-sop).
 

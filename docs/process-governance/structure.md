@@ -1,6 +1,6 @@
 ---
 id: structure
-title: Redesigning the Space Structure
+title: Redesigning the space structure
 description: "Redesigning a documentation space's information architecture around what its user groups actually need to find."
 sidebar_label: Structure
 slug: /process-governance/structure
@@ -38,7 +38,7 @@ As a site map, it's flat on purpose – nothing buried more than one level below
 
 ## What an architecture and design page contains
 
-The **SOPs / Runbooks** category has [Sample SOP Template](./template-sop) as its worked example. **Architecture & Design** deserves the same treatment – a page that's mostly a diagram, with just enough prose to explain the reasoning a diagram can't carry on its own:
+The **SOPs / Runbooks** category has [Sample SOP template](./template-sop) as its worked example. **Architecture & Design** deserves the same treatment – a page that's mostly a diagram, with just enough prose to explain the reasoning a diagram can't carry on its own:
 
 ![Representative network architecture diagram: three exchange or venue connections cross-connect into a primary, active colo containing market data feed handlers and an order routing and trading engine; a dashed failover replication link connects the primary colo to a standby secondary colo in DR mode with the same warm-standby components; the primary colo connects down through a firewall and gateway, labelled monitoring and change access only, to a segmented corporate network containing office, research, and development, which has no direct path to production](/img/process-governance-architecture.svg)
 
@@ -50,4 +50,4 @@ Two details in this diagram carry more weight than the picture alone shows. The 
 
 The split between architecture and runbooks is the one decision I'd point to first if someone asked why this structure and not another. Everything else follows the same logic: put content where the person who needs it fastest needs to look first, without making the other three audiences pay much of a price for it.
 
-See [Sample SOP Template](./template-sop) for what one of the standardised pages actually looks like, and [Ownership & Review Model](./governance) for how ownership gets maintained once the redesign is finished and nobody's paying close attention any more.
+See [Sample SOP template](./template-sop) for what one of the standardised pages actually looks like, and [Ownership & Review Model](./governance) for how ownership gets maintained once the redesign is finished and nobody's paying close attention any more.

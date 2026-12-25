@@ -13,7 +13,7 @@ This glossary defines abbreviations used throughout the portfolio. Hover over or
 
 The page also demonstrates a reusable documentation pattern: concise term definitions, accessible keyboard interaction, and contextual explanations that keep readers in flow.
 
-For the full list of terms used across the FM Operations and Process Governance case study, see the [documentation glossary](/docs/glossary/reference).
+For the full list of terms used across the FM operations and process governance case study, see the [documentation glossary](/docs/glossary/reference).
 
 ## Abbreviations
 
@@ -29,10 +29,10 @@ For the full list of terms used across the FM Operations and Process Governance 
 | <abbr className="glossary-term" tabIndex={0} data-glossary-key="apac" data-definition="Asia-Pacific: the region covering operations and documentation for APAC markets and facilities.">APAC</abbr> | Asia-Pacific | [PPM Procedure](./fm-operations/ppm-procedure) |
 | <abbr className="glossary-term" tabIndex={0} data-glossary-key="ams" data-definition="Americas: the region covering operations and documentation for North, Central, and South American markets.">AMS</abbr> | Americas | [PPM Procedure](./fm-operations/ppm-procedure) |
 | <abbr className="glossary-term" tabIndex={0} data-glossary-key="sme" data-definition="Subject matter expert: the person with authoritative knowledge of a process, system, or domain, who validates that documentation reflects how things actually work.">SME</abbr> | Subject matter expert | [Documentation Strategy](./fm-operations/documentation-strategy) |
-| <abbr className="glossary-term" tabIndex={0} data-glossary-key="dmaic" data-definition="Define, Measure, Analyze, Improve, Control: a Six Sigma framework for diagnosing and fixing a broken process.">DMAIC</abbr> | Define, Measure, Analyze, Improve, Control | [Process & Governance case study](./process-governance/intro) |
+| <abbr className="glossary-term" tabIndex={0} data-glossary-key="dmaic" data-definition="Define, Measure, Analyze, Improve, Control: a Six Sigma framework for diagnosing and fixing a broken process.">DMAIC</abbr> | Define, Measure, Analyze, Improve, Control | [Process & governance case study](./process-governance/intro) |
 | <abbr className="glossary-term" tabIndex={0} data-glossary-key="colo" data-definition="Colocation facility: a third-party data centre where an organisation rents space, power, and connectivity for its own servers and network equipment.">Colo</abbr> | Colocation facility | [Redesigning the Space Structure](./process-governance/structure) |
 | <abbr className="glossary-term" tabIndex={0} data-glossary-key="dr" data-definition="Disaster recovery: the standby systems and procedures that let operations fail over to a secondary site if the primary one goes down.">DR</abbr> | Disaster recovery | [Redesigning the Space Structure](./process-governance/structure) |
-| <abbr className="glossary-term" tabIndex={0} data-glossary-key="wan" data-definition="Wide area network: the connectivity that links sites together across locations, as opposed to a local network within one site.">WAN</abbr> | Wide area network | [Sample SOP Template](./process-governance/template-sop) |
+| <abbr className="glossary-term" tabIndex={0} data-glossary-key="wan" data-definition="Wide area network: the connectivity that links sites together across locations, as opposed to a local network within one site.">WAN</abbr> | Wide area network | [Sample SOP template](./process-governance/template-sop) |
 
 ## In context
 

@@ -1,15 +1,15 @@
 ---
 id: rotko-sample
-title: "Sample: Vector Search API"
+title: "Sample: Vector search API"
 description: "A portfolio writing sample documenting a real-time vector search API, in the style of AI/ML platform documentation."
-sidebar_label: "Vector Search API (Sample)"
+sidebar_label: "Vector search API (sample)"
 ---
 
 :::info Portfolio sample
 This is a **portfolio writing sample** demonstrating documentation style for a vector database API. It is written in the style of real-time database and AI tooling documentation – the category I work in daily at KX.
 :::
 
-# Vector Search API
+# Vector search API
 
 **Rotko** is a real-time vector database designed for AI and machine learning workloads requiring low-latency similarity search over high-dimensional data.
 

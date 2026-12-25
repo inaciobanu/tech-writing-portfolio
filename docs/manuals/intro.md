@@ -1,12 +1,12 @@
 ---
 id: intro
-title: User Manual
+title: User manual
 description: "The PayFlow Dashboard user manual – managing payments, customers, and account settings."
 sidebar_label: Overview
 slug: /manuals/intro
 ---
 
-# PayFlow Dashboard – User Manual
+# PayFlow Dashboard – user manual
 
 Welcome to the PayFlow Dashboard. This manual covers everything you need to manage payments, customers, and your account settings – no technical knowledge required.
 
@@ -23,8 +23,8 @@ Welcome to the PayFlow Dashboard. This manual covers everything you need to mana
 
 | Section | Description |
 |---|---|
-| [Getting Started](./getting-started) | Create your account and make your first test payment. |
-| [Dashboard Overview](./dashboard) | Take a guided tour of every section. |
+| [Getting started](./getting-started) | Create your account and make your first test payment. |
+| [Dashboard overview](./dashboard) | Take a guided tour of every section. |
 | [Troubleshooting](./troubleshooting) | Fix common issues. |
 
 ## Getting help
