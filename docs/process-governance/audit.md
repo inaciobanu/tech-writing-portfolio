@@ -1,12 +1,12 @@
 ---
 id: audit
-title: Auditing an existing documentation space
+title: Audit an existing documentation space
 description: "How I audited a Network Infrastructure team's six-year-old Confluence space before redesigning it."
 sidebar_label: Audit
 slug: /process-governance/audit
 ---
 
-# Auditing an existing documentation space
+# Audit an existing documentation space
 
 Before I touched the structure, I needed to know what was actually in the space. Redesigning it without doing that first just moves the same mess into better-looking folders. I've done that the wrong way round before, on a smaller project, and had to go back and redo it.
 
@@ -47,7 +47,7 @@ Two flags mattered more than the Keep/Update/Merge/Archive call itself: whether 
 
 Two things fed directly into the next stage: a ranked list of what needed merging or updating before it went anywhere near the new structure, and a list of ownerless pages that became the starting point for [assigning ownership](./governance).
 
-See [Redesigning the Space Structure](./structure) for what I built once the audit was done.
+See [Redesign the space structure](./structure) for what I built once the audit was done.
 
 ---
 

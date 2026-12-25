@@ -2,7 +2,7 @@
 id: fm-intro
 title: Facilities management case study
 description: "A fictional but realistic case study showing how I would take responsibility for fragmented global documentation and systematically transform it."
-sidebar_label: FM Case Study
+sidebar_label: FM case study
 slug: /fm-operations
 ---
 

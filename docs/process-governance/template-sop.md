@@ -8,7 +8,7 @@ slug: /process-governance/template-sop
 
 # Standard operating procedure: Adding a new site to the network
 
-I wrote this one the way I'd ideally do it: sit with the engineer who actually runs this procedure and write down what they do, rather than repeat what the old page claimed. In practice the two wouldn't fully match – more on that in [Finding and Fixing a Broken Process](./process-improvement).
+I wrote this one the way I'd ideally do it: sit with the engineer who actually runs this procedure and write down what they do, rather than repeat what the old page claimed. In practice the two wouldn't fully match – more on that in [Find and fix a broken process](./process-improvement).
 
 **Owner:** Network Infrastructure (site provisioning) · **Backup owner:** Change Management lead
 **Last reviewed:** 2026-10-13 · **Next review due:** 2027-01-13
@@ -73,8 +73,8 @@ If validation fails and the issue can't be resolved within the change window:
 Italic items below are pages that would exist in a real documentation space (architecture references, policy pages, other runbooks) but aren't part of this portfolio sample, so they aren't linked. Linked items point to real pages on this site.
 :::
 
-- [Ownership & Review Model](./governance) – ownership and review policy for this page
-- [Finding and Fixing a Broken Process](./process-improvement) – why site provisioning procedures need checking against what engineers actually do
+- [Ownership & review model](./governance) – ownership and review policy for this page
+- [Find and fix a broken process](./process-improvement) – why site provisioning procedures need checking against what engineers actually do
 - *Architecture & Design → WAN Routing Overview*
 - *Policies & Standards → Naming Conventions and Access Standards*
 - *SOPs / Runbooks → Change Management Process*

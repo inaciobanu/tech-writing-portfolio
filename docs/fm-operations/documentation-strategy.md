@@ -2,7 +2,7 @@
 id: documentation-strategy
 title: How I'd drive this transformation
 description: "My approach to taking a fragmented global documentation estate from chaos to control."
-sidebar_label: Strategic Approach
+sidebar_label: Strategic approach
 slug: /fm-operations/documentation-strategy
 ---
 

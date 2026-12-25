@@ -48,7 +48,7 @@ Not every page carries the same risk if it goes stale, so the cycle is tiered in
 
 A review usually means the owner confirms the page is accurate and updates the date. It doesn't require a rewrite.
 
-Appointing an owner and setting a date helps, but on its own it's not enough – neither one necessarily prompts anyone to look. What closes that gap is a separate story – see [Finding and Fixing a Broken Process](./process-improvement).
+Appointing an owner and setting a date helps, but on its own it's not enough – neither one necessarily prompts anyone to look. What closes that gap is a separate story – see [Find and fix a broken process](./process-improvement).
 
 ## Naming and templates
 
@@ -66,4 +66,4 @@ None of this holds up if it's designed in isolation. Ideally, the review cadence
 
 ## Beyond one team
 
-Nothing here is specific to networking. The ownership model, review cadence, and templates would transfer to another team's space directly – only the section topics in [Redesigning the Space Structure](./structure) would need to change. A shared template library, held centrally rather than reinvented per team, means other teams can adopt it without everyone designing their own version from scratch. And running the audit again a year later is a direct way to check whether any of it held: fewer ownerless pages and fewer overdue reviews than last time means it worked.
+Nothing here is specific to networking. The ownership model, review cadence, and templates would transfer to another team's space directly – only the section topics (see [Redesign the space structure](./structure)) would need to change. A shared template library, held centrally rather than reinvented per team, means other teams can adopt it without everyone designing their own version from scratch. And running the audit again a year later is a direct way to check whether any of it held: fewer ownerless pages and fewer overdue reviews than last time means it worked.

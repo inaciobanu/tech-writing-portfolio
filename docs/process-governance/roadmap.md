@@ -44,7 +44,7 @@ Three rules shape it. I listen before I change anything. I fix pages in order of
 ## Week 4: Fix, map, and measure
 
 - Rewrite the priority pages with an engineer reviewing each one, using the templates and the two reviews described in the [Confluence build](confluence-build.md).
-- As in [Finding and Fixing a Broken Process](process-improvement.md), map one process that causes friction from start to finish with the people who run it. Propose one change.
+- As in [Find and fix a broken process](process-improvement.md), map one process that causes friction from start to finish with the people who run it. Propose one change.
 - Set up the document register and the review reminder.
 - Repeat the analytics check, and read the survey results again against the baseline in a later round.
 

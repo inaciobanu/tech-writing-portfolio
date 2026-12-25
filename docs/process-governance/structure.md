@@ -1,12 +1,12 @@
 ---
 id: structure
-title: Redesigning the space structure
+title: Redesign the space structure
 description: "Redesigning a documentation space's information architecture around what its user groups actually need to find."
 sidebar_label: Structure
 slug: /process-governance/structure
 ---
 
-# Redesigning the space structure
+# Redesign the space structure
 
 The old space grew by whoever needed a page adding one wherever seemed convenient that day. There was no model of what belonged where. Before drawing a new one, I asked a more basic question: who actually opens this space, and what are they trying to do in the two minutes after they land on it?
 
@@ -50,4 +50,4 @@ Two details in this diagram carry more weight than the picture alone shows. The 
 
 The split between architecture and runbooks is the one decision I'd point to first if someone asked why this structure and not another. Everything else follows the same logic: put content where the person who needs it fastest needs to look first, without making the other three audiences pay much of a price for it.
 
-See [Sample SOP template](./template-sop) for what one of the standardised pages actually looks like, and [Ownership & Review Model](./governance) for how ownership gets maintained once the redesign is finished and nobody's paying close attention any more.
+See [Sample SOP template](./template-sop) for what one of the standardised pages actually looks like, and [Ownership & review model](./governance) for how ownership gets maintained once the redesign is finished and nobody's paying close attention any more.
