@@ -43,7 +43,7 @@ Retry-After: 30
 | `X-RateLimit-Reset` | Unix timestamp when the current window resets |
 | `Retry-After` | Seconds to wait before retrying (sent on `429` only) |
 
-## Handling 429 errors
+## Handle 429 errors
 
 When you exceed your rate limit, the API returns `429 Too Many Requests`. Wait out the window and honor `Retry-After` rather than retrying immediately or on a fixed backoff schedule:
 

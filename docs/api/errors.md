@@ -95,7 +95,7 @@ See [Create a payment](./reference/create-payment)'s 409 response.
 
 Returned by every endpoint. See [Rate limits](./rate-limits) for `rate_limited`; `server_error` isn't caused by anything in the request. Retrying won't fail again for that reason, but on a write (`createPayment`, `createRefund`, `createCustomer`) a retry without an `Idempotency-Key` risks a duplicate if the original request actually succeeded server-side despite returning `500` – always send one on writes so a retry replays the original response instead.
 
-## Handling errors
+## Handle errors
 
 ```python
 import requests

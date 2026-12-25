@@ -610,7 +610,7 @@ Automation should report the page, sample, and failure clearly. A failing check 
 
 Sometimes a sample cannot be executed in CI because it needs a paid service, a private environment, or an interactive device. Do not pretend automation ran it. Record the limitation, the manual test method, the owner, the verification date, and the next review date. If a person checks it successfully, mark it **Manually verified**. If nobody has checked it, mark it **Illustrative** and do not use it as the main user-facing path.
 
-## Contributing changes
+## Contribute changes
 
 For a shared style guide or documentation repository, make the contribution path as clear as the authoring rules:
 

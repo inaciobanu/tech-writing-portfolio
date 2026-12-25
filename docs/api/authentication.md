@@ -20,7 +20,7 @@ You have two types of API keys:
 The two aren't interchangeable. Using a test key where a live key is expected, or the reverse, returns `invalid_api_key`.
 
 :::warning Keep your keys secret
-Never expose API keys in client-side code, public repositories, or logs. Call PayFlow from your server, not from a browser or mobile app. If a key is compromised, [rotate it](#rotating-api-keys) immediately.
+Never expose API keys in client-side code, public repositories, or logs. Call PayFlow from your server, not from a browser or mobile app. If a key is compromised, [rotate it](#rotate-api-keys) immediately.
 :::
 
 ## Get your API keys
@@ -31,7 +31,7 @@ Never expose API keys in client-side code, public repositories, or logs. Call Pa
 
 Use the test key while you build. Switch to the live key only when you're ready to charge real cards.
 
-## Making authenticated requests
+## Make authenticated requests
 
 Include your API key as a Bearer token in every request. This request lists your payments:
 
@@ -42,7 +42,7 @@ curl https://api.payflow.io/v2/payments \
 
 Replace `YOUR_TEST_KEY` with your key. A `200` response means your key works. A `401` means it doesn't – see [Authentication errors](#authentication-errors).
 
-## Using environment variables
+## Use environment variables
 
 Store your API key in an environment variable rather than hardcoding it:
 
@@ -61,7 +61,7 @@ headers = {
 }
 ```
 
-## Rotating API keys
+## Rotate API keys
 
 If you suspect a key has been compromised:
 

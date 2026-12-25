@@ -64,7 +64,7 @@ npm start
 
 The site will open at `http://localhost:3000`.
 
-### Regenerating the API reference
+### Regenerate the API reference
 
 `npm start` and `npm run build` regenerate `docs/api/reference/` from `openapi/payflow.yaml` automatically before every run, via npm's `prestart`/`prebuild` hooks – there's nothing to run by hand after editing the spec. The **API Reference** sidebar entries are derived from that same generated output at build time (see `sidebars.js` and `scripts/build-api-sidebar.js`), so adding or removing an endpoint can't leave the sidebar out of sync.
 
@@ -74,7 +74,7 @@ To just regenerate without starting the development server or a full build:
 npm run gen-api-docs
 ```
 
-### Regenerating the favicon and social preview image
+### Regenerate the favicon and social preview image
 
 After editing `assets/social/favicon.svg` or `assets/social/og-image.svg`:
 
@@ -84,7 +84,7 @@ npm run gen-social-images
 
 This renders both to PNG in `static/img/`. `sharp` is a devDependency used only by this script – it isn't part of the site build itself.
 
-### Running the prose linter locally
+### Run the prose linter locally
 
 Requires the [Vale CLI](https://vale.sh/docs/install) installed separately (not an npm package):
 
@@ -151,7 +151,7 @@ tech-writing-portfolio/
 
 ---
 
-## Adding a new section
+## Add a new section
 
 1. Create a folder under `docs/` (e.g. `docs/tutorials/`)
 2. Add `.md` files with front matter (`id`, `title`)

@@ -16,7 +16,7 @@ Naming an owner and setting a review date doesn't hold up on its own, and the ga
 
 That's more of a process problem than a documentation one. The pages themselves are fine – it's the thing meant to keep them that way that's missing a trigger.
 
-## Mapping it
+## Map it
 
 I sketched out the state this tends to fall into, next to the shorter state I wanted instead:
 

@@ -44,7 +44,7 @@ I work docs-as-code by default: Markdown, Git, pull requests, and CI/CD pipeline
 
 ## Technical environment
 
-| Category | Tools & Platforms |
+| Category | Tools & platforms |
 |---|---|
 | **Docs-as-code** | Markdown · MDX · Git / GitHub / GitLab · VS Code · MkDocs · Docusaurus |
 | **CI/CD & tooling** | GitHub Actions · Vale · lychee · Docker |
@@ -84,18 +84,18 @@ These are the principles I apply to every project – not as a checklist, but as
 
 | Language | Level |
 |---|---|
-| English | Native / Bilingual |
-| Italian | Professional Working |
-| Spanish | Professional Working |
-| Portuguese | Professional Working |
-| French | Limited Working |
+| English | Native / bilingual |
+| Italian | Professional working |
+| Spanish | Professional working |
+| Portuguese | Professional working |
+| French | Limited working |
 | Japanese | Elementary |
 
 ---
 
 ## Awards
 
-- 🏆 Recognized with 7 industry awards for copywriting and content strategy at SEOzon Prime, 2020–2022 (full list on [LinkedIn](https://www.linkedin.com/in/inaciobanu/details/honors/))
+- 🏆 Won 7 international awards for specialist content strategy at SEOzon Prime, 2020–2022 (full list on [LinkedIn](https://www.linkedin.com/in/inaciobanu/details/honors/))
 - 📸 Sixth Overall Winner – Ealing Wildlife Group Annual Photo Competition, Oct 2020
 
 ---
@@ -116,6 +116,6 @@ These are the principles I apply to every project – not as a checklist, but as
 
 ---
 
-:::tip Available for senior technical writing roles
-I'm open to Senior Technical Writer roles. [Get in touch →](mailto:inatechwriter@gmail.com)
+:::tip Open to new roles
+I'm open to senior technical writer and documentation engineer roles. [Get in touch →](mailto:inatechwriter@gmail.com)
 :::

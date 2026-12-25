@@ -174,7 +174,7 @@ PrimaryBid fires webhook events for key lifecycle changes. Configure your endpoi
 }
 ```
 
-### Verifying webhook signatures
+### Verify webhook signatures
 
 Every webhook includes a `PrimaryBid-Signature` header. Verify it to ensure the payload is genuine:
 

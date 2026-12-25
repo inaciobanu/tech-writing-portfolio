@@ -27,6 +27,6 @@ Welcome to the PayFlow Dashboard. This manual covers everything you need to mana
 | [Dashboard overview](./dashboard) | Take a guided tour of every section. |
 | [Troubleshooting](./troubleshooting) | Fix common issues. |
 
-## Getting help
+## Get help
 
 If you can't find the answer you need here, contact our support team at **support@payflow.io** or use the in-app chat (select the **?** icon in the bottom right of the Dashboard).

@@ -31,7 +31,7 @@ My first instinct was to delete the Archive pile outright – it was outdated, w
 
 Two flags mattered more than the Keep/Update/Merge/Archive call itself: whether a page had a named owner, and whether it had ever been reviewed. A page can be Keep-worthy today and still be one departure away from going stale, if nobody's accountable for checking it.
 
-## Tracking it
+## Track it
 
 | Page | Owner | Last Updated | Status | Action |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ Documents rated High overall, or High on several dimensions, indicate:
 
 The risk matrix allows a team lead or documentation owner to see at a glance which documents need urgent attention and which can be left stable.
 
-### Using the audit for prioritisation
+### Use the audit for prioritisation
 
 Once you've scored all documents, prioritise remediation by:
 

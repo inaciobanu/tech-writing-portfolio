@@ -60,7 +60,7 @@ Three templates cover most of the space: the SOP template shown in [Sample SOP t
 
 There's a style standard behind all of it, built on Google's developer documentation style guide: plain language over jargon, active voice, present tense, second person for anything the reader has to do, numbered steps for anything sequential, and British English spelling throughout – the space serves engineers across regions, and a single spelling convention is one less thing for anyone to second-guess. Warnings go in a labelled Caution or Important line, not buried in a paragraph. Any term that isn't obvious gets one entry in the Onboarding & Training glossary instead of being re-explained inline on every page that uses it.
 
-## Working across teams
+## Work across teams
 
 None of this holds up if it's designed in isolation. Ideally, the review cadence for SOPs gets checked against the change management lead directly, to confirm it matches how often the underlying process actually changes. The naming convention would go through review rounds with security too, since they're the ones who need to tell policy pages from procedure pages at a glance for their own audit purposes. And the [site provisioning SOP](./template-sop) only holds up if it reflects what the engineer running it actually does day to day, not just what the previous version of the page claimed – which is why I'd want to sit down with them directly rather than take the page at its word.
 

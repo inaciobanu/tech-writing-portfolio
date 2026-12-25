@@ -19,7 +19,7 @@ The **Payments** page lists all transactions, newest first. Use the search bar a
 
 Select any payment to see its full details, including the card used, timestamps, and any associated metadata.
 
-### Issuing a refund
+### Issue a refund
 
 1. Open the payment you want to refund.
 2. Select **Refund** in the top right.
